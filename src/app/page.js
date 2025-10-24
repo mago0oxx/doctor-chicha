@@ -1,3 +1,12 @@
+import Header from '@/app/components/Header'
+import Hero from '@/app/components/Hero'
+import Categorias from '@/app/components/Categorias'
+import Productos from '@/app/components/Productos'
+import Contacto from '@/app/components/Contacto'
+import Footer from '@/app/components/Footer'
+
+
+
 import Image from "next/image";
 
 export default function Home() {
